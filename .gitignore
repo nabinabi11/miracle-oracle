@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.log
+
+# runtime config & data
+strategy/sources.json
+strategy/db/
+strategy/daily-raw/
+strategy/transcripts/
+strategy/synthesis/
+vector_store/
+*.db
+*.db-shm
+*.db-wal
+*-state.json
