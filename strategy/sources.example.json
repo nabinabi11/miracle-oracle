@@ -1,0 +1,127 @@
+{
+  "_comment": "Default sources = official channels/blogs of top AI labs. Edit freely for your niche. Copy to sources.json before running.",
+  "youtube": [
+    {
+      "name": "Anthropic",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "priority": "high",
+      "dimension": "direction"
+    },
+    {
+      "name": "OpenAI",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "priority": "high",
+      "dimension": "direction"
+    },
+    {
+      "name": "Google DeepMind",
+      "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "priority": "high",
+      "dimension": "direction"
+    },
+    {
+      "name": "Andrej Karpathy",
+      "channel_id": "UCPk8m_r6fkUSYmvgCBwq-sw",
+      "priority": "medium",
+      "dimension": "direction"
+    },
+    {
+      "name": "Lex Fridman Podcast",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "priority": "medium",
+      "dimension": "direction"
+    },
+    {
+      "name": "AI Engineer",
+      "channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+      "priority": "medium",
+      "dimension": "direction"
+    },
+    {
+      "name": "NVIDIA",
+      "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+      "priority": "medium",
+      "dimension": "hardware"
+    },
+    {
+      "name": "NVIDIA Developer",
+      "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+      "priority": "medium",
+      "dimension": "hardware"
+    },
+    {
+      "name": "AMD",
+      "channel_id": "UCHQDjDDW8w2RieO-IuqYlyg",
+      "priority": "medium",
+      "dimension": "hardware"
+    },
+    {
+      "name": "Boston Dynamics",
+      "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+      "priority": "medium",
+      "dimension": "hardware"
+    },
+    {
+      "name": "Figure AI",
+      "channel_id": "UCYlq-KmwPjc1DtsGmthFqSQ",
+      "priority": "medium",
+      "dimension": "hardware"
+    },
+    {
+      "name": "1X Technologies",
+      "channel_id": "UCSCB0UN0Xh4UD9YxtzcjLvg",
+      "priority": "medium",
+      "dimension": "hardware"
+    },
+    {
+      "name": "Unitree Robotics",
+      "channel_id": "UCsMbp4V8oxzHCMdOUP-3oWw",
+      "priority": "medium",
+      "dimension": "hardware"
+    },
+    {
+      "name": "Tesla",
+      "channel_id": "UC5WjFrtBdufl6CZojX3D8dQ",
+      "priority": "medium",
+      "dimension": "hardware"
+    }
+  ],
+  "blogs": [
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "priority": "high",
+      "dimension": "direction"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "priority": "high",
+      "dimension": "direction"
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "priority": "high",
+      "dimension": "direction"
+    },
+    {
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/feed/",
+      "priority": "medium",
+      "dimension": "hardware"
+    }
+  ],
+  "sitemaps": [
+    {
+      "name": "Anthropic News",
+      "sitemap_url": "https://www.anthropic.com/sitemap.xml",
+      "path_patterns": [
+        "/news/",
+        "/engineering/"
+      ],
+      "priority": "high",
+      "dimension": "direction"
+    }
+  ]
+}
