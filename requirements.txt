@@ -1,0 +1,5 @@
+feedparser
+requests
+aiohttp
+# vector layer (oracle_vector.py) additionally needs an embeddings backend
+# and a vector store — wire your own (e.g. lancedb + an embeddings API).
